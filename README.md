@@ -19,6 +19,7 @@ A plataforma conecta moradores antigos, novos moradores, turistas, artistas e pr
 ## Tecnologias Utilizadas
 
 | Tecnologia | Finalidade |
+
 | **HTML5** | Estrutura semântica das páginas da interface web |
 
 | **CSS3** | Estilização responsiva e identidade visual (`#000000`, `#54BEF3`, `#A8DDF7` e fonte `Share Tech Mono`) |
