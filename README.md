@@ -6,10 +6,10 @@ A plataforma conecta moradores antigos, novos moradores, turistas, artistas e pr
 
 ---
 
-## Problema Resolvido e Objetivo
+## Problema Resolvido e Objetivo.
 
 *Problema identificado*: A informação sobre eventos culturais costuma estar fragmentada em redes sociais e grupos fechados, gerando isolamento para novos moradores e dificuldade de divulgação para pequenos produtores culturais.
-
+ 
 *Objetivo*: Oferecer uma plataforma simples, responsiva e centralizada onde usuários possam descobrir, filtrar e favoritar eventos, tirar dúvidas com organizadores e interagir em um fórum comunitário.
 
 *Público-alvo*: Novos moradores, moradores antigos, turistas, produtores culturais, empresas e espaços culturais.
