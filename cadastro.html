@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Criar Conta — ROLEZIN</title>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html" style="text-decoration:none;">ROLEZIN</a>
+      <div class="auth-actions" id="authActions"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="feedback" class="feedback hidden"></div>
+    <form class="panel auth-box" onsubmit="cadastrarUsuario(event)">
+      <h2 class="section-title">CRIAR CONTA</h2>
+      <div class="field mb-12">
+        <label for="cadNome">NOME COMPLETO *</label>
+        <input type="text" id="cadNome" required>
+      </div>
+      <div class="field mb-12">
+        <label for="cadEmail">E-MAIL *</label>
+        <input type="email" id="cadEmail" required>
+      </div>
+      <div class="field mb-12">
+        <label for="cadSenha">SENHA (MÍN. 8 CARACTERES) *</label>
+        <input type="password" id="cadSenha" minlength="8" required>
+      </div>
+      <div class="field mb-12">
+        <label for="cadCidade">CIDADE *</label>
+        <input type="text" id="cadCidade" value="Curitiba" required>
+      </div>
+      <div class="field mb-12">
+        <label for="cadPerfil">TIPO DE PERFIL *</label>
+        <select id="cadPerfil" required>
+          <option value="participante">PARTICIPANTE</option>
+          <option value="organizador">ORGANIZADOR</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">CADASTRAR</button>
+    </form>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

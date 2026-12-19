@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROLEZIN — Conexão Cultural da Cidade</title>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html" style="text-decoration:none;">ROLEZIN</a>
+      <nav class="nav-links">
+        <a class="btn btn-light" href="index.html" style="text-decoration:none;">EVENTOS</a>
+        <a class="btn btn-light" href="forum.html" style="text-decoration:none;">FÓRUM</a>
+        <a class="btn btn-light" href="organizador.html" style="text-decoration:none;">ÁREA DO ORGANIZADOR</a>
+      </nav>
+      <div class="auth-actions" id="authActions"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="feedback" class="feedback hidden"></div>
+    <div class="hero">
+      <div class="hero-left">
+        <h1>ENCONTRE O ROLÊ DA SUA CIDADE</h1>
+        <p class="subtitle">Festas, teatro, palestras, lançamentos de livros, sarau e esportes em um só lugar.</p>
+        <div class="search-bar">
+          <input type="text" id="buscaTermo" placeholder="BUSCAR EVENTO...">
+          <select id="filtroCategoria">
+            <option value="">TODAS AS CATEGORIAS</option>
+            <option value="Festa">FESTA</option>
+            <option value="Teatro">TEATRO</option>
+            <option value="Palestra">PALESTRA</option>
+            <option value="Lançamento de Livro">LANÇAMENTO DE LIVRO</option>
+            <option value="Esporte">ESPORTE</option>
+            <option value="Sarau">SARAU</option>
+          </select>
+          <input type="text" id="filtroBairro" placeholder="BAIRRO...">
+          <label class="checkbox-label"><input type="checkbox" id="filtroGratis"> GRÁTIS</label>
+          <button class="btn btn-primary" onclick="renderizarEventos()">BUSCAR</button>
+          <button class="btn btn-light" onclick="limparFiltros()">LIMPAR</button>
+        </div>
+      </div>
+      <div class="hero-highlight" id="eventoDestaque"></div>
+    </div>
+
+    <h2 class="section-title">EVENTOS ATIVOS</h2>
+    <div id="listaEventos" class="events-grid"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>ROLEZIN © 2026</span>
+      <span>PROJETO ACADÊMICO · PRIVACIDADE &amp; LGPD</span>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

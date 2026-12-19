@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Área do Organizador — ROLEZIN</title>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html" style="text-decoration:none;">ROLEZIN</a>
+      <nav class="nav-links">
+        <a class="btn btn-light" href="index.html" style="text-decoration:none;">EVENTOS</a>
+        <a class="btn btn-light" href="forum.html" style="text-decoration:none;">FÓRUM</a>
+        <a class="btn btn-light" href="organizador.html" style="text-decoration:none;">ÁREA DO ORGANIZADOR</a>
+      </nav>
+      <div class="auth-actions" id="authActions"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="feedback" class="feedback hidden"></div>
+    <h2 class="section-title">ÁREA DO ORGANIZADOR · NOVO EVENTO</h2>
+    <form id="formEvento" class="panel form-grid" onsubmit="cadastrarEvento(event)">
+      <div class="field">
+        <label for="evTitulo">NOME DO EVENTO *</label>
+        <input type="text" id="evTitulo" required>
+      </div>
+      <div class="field">
+        <label for="evCategoria">CATEGORIA *</label>
+        <select id="evCategoria" required>
+          <option value="">SELECIONE</option>
+          <option value="Festa">Festa</option>
+          <option value="Teatro">Teatro</option>
+          <option value="Palestra">Palestra</option>
+          <option value="Lançamento de Livro">Lançamento de Livro</option>
+          <option value="Esporte">Esporte</option>
+          <option value="Sarau">Sarau</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="evData">DATA *</label>
+        <input type="date" id="evData" required>
+      </div>
+      <div class="field">
+        <label for="evHorario">HORÁRIO *</label>
+        <input type="time" id="evHorario" required>
+      </div>
+      <div class="field">
+        <label for="evLocal">LOCAL / ENDEREÇO *</label>
+        <input type="text" id="evLocal" placeholder="Ex: Praça Central, Rua XV, 100" required>
+      </div>
+      <div class="field">
+        <label for="evBairro">BAIRRO *</label>
+        <input type="text" id="evBairro" placeholder="Ex: Centro" required>
+      </div>
+      <div class="field">
+        <label for="evValor">VALOR (R$)</label>
+        <input type="number" id="evValor" min="0" step="0.01" value="0.00">
+      </div>
+      <div class="field full">
+        <label for="evDescricao">DESCRIÇÃO *</label>
+        <textarea id="evDescricao" rows="4" required></textarea>
+      </div>
+      <div class="field full">
+        <button type="submit" class="btn btn-primary">PUBLICAR EVENTO</button>
+      </div>
+    </form>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

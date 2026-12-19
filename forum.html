@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fórum — ROLEZIN</title>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html" style="text-decoration:none;">ROLEZIN</a>
+      <nav class="nav-links">
+        <a class="btn btn-light" href="index.html" style="text-decoration:none;">EVENTOS</a>
+        <a class="btn btn-light" href="forum.html" style="text-decoration:none;">FÓRUM</a>
+        <a class="btn btn-light" href="organizador.html" style="text-decoration:none;">ÁREA DO ORGANIZADOR</a>
+      </nav>
+      <div class="auth-actions" id="authActions"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="feedback" class="feedback hidden"></div>
+    <h2 class="section-title">FÓRUM DA COMUNIDADE</h2>
+    <form class="panel mb-24" onsubmit="criarTopico(event)">
+      <div class="field mb-12">
+        <label for="topicoTitulo">TÍTULO DO TÓPICO *</label>
+        <input type="text" id="topicoTitulo" placeholder="Ex: Dicas de samba no Centro" required>
+      </div>
+      <div class="field mb-12">
+        <label for="topicoConteudo">MENSAGEM *</label>
+        <textarea id="topicoConteudo" rows="3" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">+ CRIAR TÓPICO</button>
+    </form>
+    <div id="listaTopicos" class="forum-list"></div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
