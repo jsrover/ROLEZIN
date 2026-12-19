@@ -20,11 +20,17 @@ A plataforma conecta moradores antigos, novos moradores, turistas, artistas e pr
 
 | Tecnologia | Finalidade |
 | **HTML5** | Estrutura semântica das páginas da interface web |
+
 | **CSS3** | Estilização responsiva e identidade visual (`#000000`, `#54BEF3`, `#A8DDF7` e fonte `Share Tech Mono`) |
+
 | **JavaScript** | Lógica do sistema, filtros dinâmicos, regras de negócio e persistência local no MVP (`localStorage`) |
+
 | **MySQL** | Modelagem e persistência do banco de dados relacional (`database/rolezin.sql`) |
+
 | **Git** | Controle de versão e registro do histórico de commits |
+
 | **GitHub** | Hospedagem do repositório e documentação |
+
 
 ---
 
